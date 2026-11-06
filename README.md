@@ -2,7 +2,7 @@
 
 **An Intelligent Provenance-Aware Data Management System for Screenshot-Based Image Context Verification**
 
-**Project:** CO3554 — Data Management Project, Faculty of Engineering, University of Sri Jayewardenepura  
+**Project:** CO3554 — Data Management Project 
 **Student:** W.U.S.D. Bandara (23/ENG/019)  
 **Status:** Proposal-stage repository; implementation is planned and not yet provided in this starter package.
 
@@ -22,19 +22,6 @@ The project emphasizes **data management**: ingesting and normalizing source rec
 6. **Explain the result** with references, supporting or contradictory evidence, and uncertainty (e.g., supported, possible location/time mismatch, or insufficient evidence).
 
 A missing match or similar-looking photograph alone is not proof that a claim is false.
-
-## Scope and planned milestones
-
-| Stage | Intended output |
-| --- | --- |
-| Semester 6: requirements and dataset | Requirements, data-source and license records |
-| Semester 6: database foundation | Architecture, normalized PostgreSQL schema, ingestion and seed records |
-| Semester 6: initial prototype | Screenshot upload, crop, OCR correction, stored case records |
-| Semester 7: matching and parsing | pHash/CLIP, NLP, metadata/visual/hybrid retrieval |
-| Semester 7: alignment | Location and date consistency checks, conflict/uncertainty handling |
-| Semester 7: delivery | Evidence report UI, tests, sample data, demo and reproducible setup |
-
-These are **planned** outputs, not claims that the features already exist.
 
 ## Proposed technology stack
 
