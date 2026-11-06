@@ -1,0 +1,2 @@
+# Dependencies will be added and pinned as features are implemented.
+# Intentionally empty at proposal stage: no executable application is included yet.
